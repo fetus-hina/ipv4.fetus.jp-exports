@@ -931,6 +931,7 @@
 -A RULE1 -s 166.12.0.0/14      -j RULE2
 -A RULE1 -s 167.160.26.0/24    -j RULE2
 -A RULE1 -s 167.168.0.0/16     -j RULE2
+-A RULE1 -s 168.65.192.0/19    -j RULE2
 -A RULE1 -s 169.32.0.0/14      -j RULE2
 -A RULE1 -s 169.36.0.0/15      -j RULE2
 -A RULE1 -s 169.39.0.0/16      -j RULE2
