@@ -15638,6 +15638,7 @@ deny from 115.178.120.0/21
 deny from 115.178.128.0/17
 deny from 115.180.0.0/14
 deny from 115.184.0.0/15
+deny from 115.186.6.0/23
 deny from 115.186.80.0/22
 deny from 115.187.0.0/20
 deny from 115.187.16.0/23
@@ -16611,6 +16612,9 @@ deny from 130.49.164.0/22
 deny from 130.49.172.0/22
 deny from 130.49.176.0/20
 deny from 130.49.192.0/18
+deny from 130.78.192.0/20
+deny from 130.78.208.0/21
+deny from 130.78.248.0/21
 deny from 130.193.26.0/24
 deny from 130.193.32.0/19
 deny from 130.193.64.0/21
@@ -16846,6 +16850,7 @@ deny from 140.210.0.0/16
 deny from 140.213.0.0/16
 deny from 140.224.0.0/16
 deny from 140.225.112.0/20
+deny from 140.225.176.0/20
 deny from 140.237.0.0/16
 deny from 140.240.0.0/16
 deny from 140.243.0.0/16
@@ -16901,6 +16906,9 @@ deny from 141.229.104.0/22
 deny from 141.229.112.0/22
 deny from 141.229.116.0/23
 deny from 141.229.124.0/23
+deny from 141.229.130.0/23
+deny from 141.229.132.0/22
+deny from 141.229.136.0/22
 deny from 142.79.224.0/19
 deny from 142.86.0.0/16
 deny from 143.64.0.0/16
@@ -21196,7 +21204,8 @@ deny from 192.88.102.0/24
 deny from 192.88.119.0/24
 deny from 192.92.15.0/24
 deny from 192.94.174.0/24
-deny from 192.94.221.0/24
+deny from 192.94.200.0/24
+deny from 192.94.220.0/23
 deny from 192.94.233.0/24
 deny from 192.94.238.0/24
 deny from 192.100.2.0/24
