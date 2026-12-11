@@ -2132,6 +2132,7 @@ deny from 23.168.204.0/24
 deny from 23.168.212.0/24
 deny from 23.168.216.0/24
 deny from 23.168.224.0/24
+deny from 23.168.228.0/24
 deny from 23.168.236.0/24
 deny from 23.168.240.0/23
 deny from 23.169.0.0/24
@@ -9948,8 +9949,7 @@ deny from 137.42.0.0/16
 deny from 137.45.0.0/16
 deny from 137.46.0.0/16
 deny from 137.48.0.0/16
-deny from 137.49.0.0/17
-deny from 137.49.128.0/18
+deny from 137.49.0.0/18
 deny from 137.49.224.0/19
 deny from 137.51.0.0/16
 deny from 137.52.0.0/15
@@ -11758,6 +11758,7 @@ deny from 151.147.0.0/16
 deny from 151.148.0.0/14
 deny from 151.152.0.0/16
 deny from 151.154.0.0/15
+deny from 151.157.0.0/18
 deny from 151.159.0.0/16
 deny from 151.160.0.0/13
 deny from 151.168.0.0/15
