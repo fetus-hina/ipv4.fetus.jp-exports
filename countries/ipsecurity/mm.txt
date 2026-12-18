@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <ipSecurity allowUnlisted="true">
+  <add allowed="false" ipAddress="5.28.36.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="27.109.116.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="37.111.0.0" subnetMask="255.255.128.0" />
   <add allowed="false" ipAddress="42.156.32.0" subnetMask="255.255.252.0" />

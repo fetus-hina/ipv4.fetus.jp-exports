@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <ipSecurity allowUnlisted="true">
+  <add allowed="false" ipAddress="23.143.252.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="23.167.244.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="23.168.164.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="23.168.188.0" subnetMask="255.255.255.0" />
@@ -1758,6 +1759,7 @@
   <add allowed="false" ipAddress="138.121.208.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="138.121.224.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="138.121.232.0" subnetMask="255.255.248.0" />
+  <add allowed="false" ipAddress="138.121.244.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="138.121.248.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="138.122.0.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="138.122.8.0" subnetMask="255.255.248.0" />
