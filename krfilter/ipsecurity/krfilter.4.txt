@@ -5947,7 +5947,8 @@
   <add allowed="false" ipAddress="80.224.0.0" subnetMask="255.255.128.0" />
   <add allowed="false" ipAddress="80.224.128.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="80.224.160.0" subnetMask="255.255.240.0" />
-  <add allowed="false" ipAddress="80.224.176.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="80.224.177.0" subnetMask="255.255.255.0" />
+  <add allowed="false" ipAddress="80.224.178.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="80.224.183.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="80.224.184.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="80.224.192.0" subnetMask="255.255.240.0" />
@@ -7335,6 +7336,7 @@
   <add allowed="false" ipAddress="85.202.88.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="85.202.96.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="85.202.144.0" subnetMask="255.255.240.0" />
+  <add allowed="false" ipAddress="85.202.162.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="85.202.168.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="85.202.196.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="85.202.200.0" subnetMask="255.255.254.0" />
@@ -12812,7 +12814,7 @@
   <add allowed="false" ipAddress="94.101.4.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="94.101.8.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="94.101.11.0" subnetMask="255.255.255.0" />
-  <add allowed="false" ipAddress="94.101.12.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="94.101.14.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="94.101.16.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="94.101.32.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="94.101.98.0" subnetMask="255.255.254.0" />
@@ -13362,6 +13364,7 @@
   <add allowed="false" ipAddress="95.131.216.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="95.131.232.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="95.131.240.0" subnetMask="255.255.240.0" />
+  <add allowed="false" ipAddress="95.133.32.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="95.133.96.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="95.133.128.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="95.133.152.0" subnetMask="255.255.248.0" />
@@ -16044,6 +16047,7 @@
   <add allowed="false" ipAddress="153.59.0.0" subnetMask="255.255.0.0" />
   <add allowed="false" ipAddress="153.60.32.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="153.60.192.0" subnetMask="255.255.192.0" />
+  <add allowed="false" ipAddress="153.70.128.0" subnetMask="255.255.192.0" />
   <add allowed="false" ipAddress="153.76.32.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="153.76.144.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="153.76.176.0" subnetMask="255.255.254.0" />
@@ -16205,7 +16209,8 @@
   <add allowed="false" ipAddress="157.171.0.0" subnetMask="255.255.0.0" />
   <add allowed="false" ipAddress="157.172.0.0" subnetMask="255.255.0.0" />
   <add allowed="false" ipAddress="157.173.0.0" subnetMask="255.255.224.0" />
-  <add allowed="false" ipAddress="157.173.32.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="157.173.32.0" subnetMask="255.255.254.0" />
+  <add allowed="false" ipAddress="157.173.34.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="157.173.36.0" subnetMask="255.255.254.0" />
   <add allowed="false" ipAddress="157.173.40.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="157.173.48.0" subnetMask="255.255.240.0" />
@@ -19779,7 +19784,8 @@
   <add allowed="false" ipAddress="185.69.32.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="185.69.44.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="185.69.48.0" subnetMask="255.255.240.0" />
-  <add allowed="false" ipAddress="185.69.64.0" subnetMask="255.255.240.0" />
+  <add allowed="false" ipAddress="185.69.68.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="185.69.72.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="185.69.84.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="185.69.96.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="185.69.104.0" subnetMask="255.255.252.0" />
@@ -22932,6 +22938,7 @@
   <add allowed="false" ipAddress="185.186.16.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="185.186.32.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="185.186.56.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="185.186.66.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="185.186.68.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="185.186.72.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="185.186.84.0" subnetMask="255.255.252.0" />

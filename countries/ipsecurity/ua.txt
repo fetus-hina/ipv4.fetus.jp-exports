@@ -508,7 +508,8 @@
   <add allowed="false" ipAddress="91.200.52.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="91.200.56.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="91.200.60.0" subnetMask="255.255.255.0" />
-  <add allowed="false" ipAddress="91.200.72.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="91.200.72.0" subnetMask="255.255.254.0" />
+  <add allowed="false" ipAddress="91.200.74.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="91.200.80.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="91.200.112.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="91.200.124.0" subnetMask="255.255.252.0" />
@@ -1059,7 +1060,10 @@
   <add allowed="false" ipAddress="95.109.128.0" subnetMask="255.255.128.0" />
   <add allowed="false" ipAddress="95.128.195.0" subnetMask="255.255.255.0" />
   <add allowed="false" ipAddress="95.132.0.0" subnetMask="255.255.0.0" />
-  <add allowed="false" ipAddress="95.133.0.0" subnetMask="255.255.192.0" />
+  <add allowed="false" ipAddress="95.133.0.0" subnetMask="255.255.224.0" />
+  <add allowed="false" ipAddress="95.133.36.0" subnetMask="255.255.252.0" />
+  <add allowed="false" ipAddress="95.133.40.0" subnetMask="255.255.248.0" />
+  <add allowed="false" ipAddress="95.133.48.0" subnetMask="255.255.240.0" />
   <add allowed="false" ipAddress="95.133.64.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="95.133.144.0" subnetMask="255.255.252.0" />
   <add allowed="false" ipAddress="95.133.174.0" subnetMask="255.255.254.0" />
@@ -1165,7 +1169,6 @@
   <add allowed="false" ipAddress="176.98.0.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="176.98.64.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="176.100.0.0" subnetMask="255.255.224.0" />
-  <add allowed="false" ipAddress="176.100.56.0" subnetMask="255.255.248.0" />
   <add allowed="false" ipAddress="176.101.192.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="176.102.32.0" subnetMask="255.255.224.0" />
   <add allowed="false" ipAddress="176.102.192.0" subnetMask="255.255.224.0" />
