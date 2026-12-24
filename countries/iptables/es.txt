@@ -24,7 +24,6 @@
 -A RULE1 -s 2.152.48.0/21      -j RULE2
 -A RULE1 -s 2.152.56.0/23      -j RULE2
 -A RULE1 -s 2.152.75.0/24      -j RULE2
--A RULE1 -s 2.152.102.0/23     -j RULE2
 -A RULE1 -s 2.152.112.0/20     -j RULE2
 -A RULE1 -s 2.152.160.0/20     -j RULE2
 -A RULE1 -s 2.152.182.0/23     -j RULE2
