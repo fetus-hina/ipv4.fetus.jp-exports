@@ -1,4 +1,5 @@
 -A RULE1 -s 1.52.0.0/14        -j RULE2
+-A RULE1 -s 2.152.112.0/20     -j RULE2
 -A RULE1 -s 14.0.16.0/20       -j RULE2
 -A RULE1 -s 14.160.0.0/11      -j RULE2
 -A RULE1 -s 14.224.0.0/11      -j RULE2
