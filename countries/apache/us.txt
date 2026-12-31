@@ -2183,10 +2183,13 @@ deny from 23.169.240.0/22
 deny from 23.169.244.0/23
 deny from 23.169.248.0/21
 deny from 23.170.0.0/24
+deny from 23.170.4.0/24
 deny from 23.170.8.0/24
 deny from 23.170.12.0/24
 deny from 23.170.24.0/24
+deny from 23.170.36.0/24
 deny from 23.170.40.0/24
+deny from 23.170.44.0/24
 deny from 23.170.48.0/23
 deny from 23.170.56.0/24
 deny from 23.170.65.0/24
@@ -7067,6 +7070,7 @@ deny from 80.43.128.0/17
 deny from 80.44.0.0/16
 deny from 80.46.160.0/19
 deny from 80.47.240.0/20
+deny from 80.66.128.0/20
 deny from 80.70.192.0/20
 deny from 80.73.134.0/23
 deny from 80.76.36.0/22
