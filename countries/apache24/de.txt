@@ -195,7 +195,13 @@ Require not ip 9.206.0.0/16
 Require not ip 9.210.0.0/15
 Require not ip 13.140.0.0/18
 Require not ip 13.140.64.0/19
-Require not ip 13.140.128.0/17
+Require not ip 13.140.128.0/18
+Require not ip 13.140.192.0/22
+Require not ip 13.140.197.0/24
+Require not ip 13.140.198.0/23
+Require not ip 13.140.200.0/21
+Require not ip 13.140.208.0/20
+Require not ip 13.140.224.0/19
 Require not ip 13.141.0.0/16
 Require not ip 23.19.48.0/22
 Require not ip 23.88.0.0/17
@@ -3206,7 +3212,6 @@ Require not ip 151.106.0.0/17
 Require not ip 151.123.176.0/21
 Require not ip 151.136.0.0/16
 Require not ip 151.189.0.0/16
-Require not ip 151.218.0.0/16
 Require not ip 151.237.248.0/21
 Require not ip 151.248.24.0/21
 Require not ip 151.252.40.0/21
@@ -3934,7 +3939,6 @@ Require not ip 185.56.148.0/22
 Require not ip 185.56.228.0/22
 Require not ip 185.57.0.0/22
 Require not ip 185.57.24.0/24
-Require not ip 185.57.27.0/24
 Require not ip 185.57.88.0/22
 Require not ip 185.57.216.0/22
 Require not ip 185.57.240.0/22
@@ -5130,6 +5134,7 @@ Require not ip 185.235.232.0/22
 Require not ip 185.236.8.0/22
 Require not ip 185.236.50.0/23
 Require not ip 185.236.112.0/22
+Require not ip 185.236.128.0/24
 Require not ip 185.236.148.0/22
 Require not ip 185.236.172.0/22
 Require not ip 185.236.252.0/22
@@ -6459,7 +6464,6 @@ Require not ip 193.163.169.0/24
 Require not ip 193.163.181.0/24
 Require not ip 193.163.182.0/24
 Require not ip 193.163.191.0/24
-Require not ip 193.163.198.0/24
 Require not ip 193.163.206.0/24
 Require not ip 193.164.8.0/24
 Require not ip 193.164.131.0/24
